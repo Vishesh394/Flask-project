@@ -1,0 +1,14 @@
+FULL STACK WEBDEVELOPMENT WITH BACKED FLASK:
+1. SET VIRTUAL ENVIRNMENT
+ C:\Users\LENOVO\OneDrive\Desktop\FS> python -m venv venv
+
+2.activating the virtual environment:
+ 	venv/Scripts/activate
+
+This command turns ON the virtual environment named venv.
+
+venv → your virtual environment folder
+
+Scripts/activate → activation script (Windows)
+3.INITIALIZING GIT:
+	git init
