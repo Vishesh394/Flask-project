@@ -10,5 +10,42 @@ This command turns ON the virtual environment named venv.
 venv → your virtual environment folder
 
 Scripts/activate → activation script (Windows)
-3.INITIALIZING GIT:
 	git init
+	git status  //shows the status of git
+	git add . // add all the files to stagging
+	git commit -m "first commit"  // first commit and passing message
+	git remote add origin git@github.com:user_Name/repo_name.git  // add remote github repo
+	git remote -v  //verify the above remote operation
+
+
+	//push to github
+	git branch -M main  //if this is new repo
+	git push -u origin main
+
+	//if there any conflict occurs then remove the remote origin
+	git  remote remove origin
+
+	//then try again with url in and then push 
+	git remote add origin https://github.com/Vishesh394/Full-stack-projects.git
+
+	//if there is an error: when the repo already contains some content then we have to pull that and then again push.
+	Pull from GitHub (allow merge)
+	Run: git pull origin main --allow-unrelated-histories
+	This will:
+	fetch GitHub’s files
+	merge them with your local project
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
